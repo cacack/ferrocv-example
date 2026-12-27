@@ -38,7 +38,7 @@ jobs:
       - name: check spelling
         uses: crate-ci/typos@530a344fe896d73d3051f14d9985d10463c95fba # v1.53.0
 
-      - uses: cacack/ferrocv/.github/actions/setup-ferrocv@bcf14b6e0966c78c58d5dc718f528d31a5e3be29 # v0.11.0
+      - uses: cacack/ferrocv/.github/actions/setup-ferrocv@8c2137237847a8b303c7d3b75f8dd76132edc9cc # v0.12.0
         with:
           version: v0.9.0
 
@@ -60,7 +60,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: cacack/ferrocv/.github/actions/setup-ferrocv@bcf14b6e0966c78c58d5dc718f528d31a5e3be29 # v0.11.0
+      - uses: cacack/ferrocv/.github/actions/setup-ferrocv@8c2137237847a8b303c7d3b75f8dd76132edc9cc # v0.12.0
         with:
           version: v0.9.0
 
